@@ -1,0 +1,16 @@
+{
+  "name": "ejercicios-testing",
+  "version": "1.0.0",
+  "description": "Ejercicios de Unit Testing con Node.js y Jest",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watchAll"
+  },
+  "keywords": ["jest", "testing", "node"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
